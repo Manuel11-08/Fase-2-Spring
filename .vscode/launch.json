@@ -1,0 +1,14 @@
+{
+    "configurations": [
+        {
+            "type": "java",
+            "name": "Spring Boot-CarrerasApplication<carreras>",
+            "request": "launch",
+            "cwd": "${workspaceFolder}",
+            "mainClass": "com.fase2.carreras.CarrerasApplication",
+            "projectName": "carreras",
+            "args": "",
+            "envFile": "${workspaceFolder}/.env"
+        }
+    ]
+}
